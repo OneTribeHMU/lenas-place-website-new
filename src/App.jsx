@@ -44,8 +44,9 @@ export default function App() {
       {/* Hero Section */}
       <section id="home" className="hero">
         <div className="hero-content">
-          <h2>Welcome to Lena's Place</h2>
-          <p>Your Premier AI Karaoke Venue & Event Space</p>
+          <h2>Lena's Place</h2>
+          <p>Lake City's premier AI karaoke venue. An exclusive 25+ sophisticated atmosphere where music, community, and entertainment come together.</p>
+          <p style={{fontSize: '1.1rem', marginBottom: '2.5rem', fontWeight: 300}}>Experience elegance with stunning red floors and dramatic diagonal wood walls throughout our event space, lounge, and outdoor venue.</p>
           <button className="cta-button">Explore Now</button>
         </div>
       </section>
