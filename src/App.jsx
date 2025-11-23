@@ -73,6 +73,12 @@ export default function App() {
             <p>Beautiful 2-acre outdoor space for concerts, festivals, and outdoor celebrations under the stars.</p>
             <p className="capacity">Capacity: 500+ guests</p>
           </div>
+          <div className="venue-card">
+            <div className="venue-icon">🤝</div>
+            <h3>Venue 215</h3>
+            <p>Dedicated space for business meetings, community partnerships, and corporate gatherings. Perfect for networking and professional events.</p>
+            <p className="capacity">Capacity: 215 guests</p>
+          </div>
         </div>
       </section>
 
